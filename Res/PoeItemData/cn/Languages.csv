@@ -1,0 +1,12 @@
+Index,Id,Text,Tag1,Tag2,Unknown0,IsEnabled,Unknown1
+0,English,English,en,,0,1,0
+1,French,Français,fr,,0,0,0
+2,German,Deutsch,de,,0,0,0
+3,Portuguese,Português (Brasil),pt-BR,br,0,0,0
+4,Russian,Русский,ru,,1,0,0
+5,Thai,ไทย,th,,0,0,0
+6,Traditional Chinese,繁體中文,zh-TW,,0,0,0
+7,Simplified Chinese,简体中文,zh-CN,,1,1,0
+8,Spanish,Español,es,,0,0,0
+9,Korean,한국어,ko-KR,,0,0,0
+10,Japanese,日本語,ja-JP,jp,0,0,1

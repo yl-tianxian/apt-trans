@@ -1,0 +1,55 @@
+Id,Name,Unknown0,TradeMarketCategoryGroupKey,Unknown1,IsHidden,IsRemoved
+Gloves,手部装备,2,"<0, 0>","[1, 2]",False,False
+Boots,脚部装备,2,"<0, 0>","[1, 2]",False,False
+BodyArmours,身体装备,2,"<0, 0>","[1, 2]",False,False
+Helmets,头部装备,2,"<0, 0>","[1, 2]",False,False
+Claws,爪类,2,"<1, 0>",[1],False,False
+Daggers,匕首,2,"<1, 0>",[1],False,False
+Wands,法杖,2,"<1, 0>",[1],False,False
+OneHandSwords,单手剑,2,"<1, 0>",[1],False,False
+ThrustingOneHandSwords,细剑,2,"<1, 0>",[1],False,False
+OneHandAxes,单手斧,2,"<1, 0>",[1],False,False
+OneHandMaces,单手锤,2,"<1, 0>",[1],False,False
+Sceptres,短杖,2,"<1, 0>",[1],False,False
+RuneDaggers,符文匕首,2,"<1, 0>",[1],False,False
+Bows,弓类,2,"<2, 0>",[1],False,False
+Staves,长杖,2,"<2, 0>",[1],False,False
+TwoHandSwords,双手剑,2,"<2, 0>",[1],False,False
+TwoHandAxes,双手斧,2,"<2, 0>",[1],False,False
+TwoHandMaces,双手锤,2,"<2, 0>",[1],False,False
+Warstaves,战杖,2,"<2, 0>",[1],False,False
+Quivers,箭袋,2,"<3, 0>",[1],False,False
+Shields,盾牌,2,"<3, 0>","[1, 2]",False,False
+Amulets,项链,2,"<4, 0>",[],False,False
+Rings,戒指,2,"<4, 0>",[],False,False
+Belts,腰带,2,"<4, 0>",[],False,False
+Talismans,魔符,2,"<4, 0>",[4],False,False
+Trinkets,夺宝饰品,2,"<4, 0>",[],False,False
+ActiveSkillGems,主动技能石,3,"<5, 0>",[],False,False
+SupportSkillGems,辅助技能石,3,"<5, 0>",[],False,False
+LifeFlasks,生命药剂,2,"<6, 0>",[1],False,False
+ManaFlasks,魔力药剂,2,"<6, 0>",[1],False,False
+HybridFlasks,复合药剂,2,"<6, 0>",[1],False,False
+UtilityFlasks,非恢复类药剂,2,"<6, 0>",[1],False,False
+Leaguestones,赛季石,1,"<7, 0>",[],False,True
+Maps,地图,1,"<7, 0>",[3],False,False
+Jewels,珠宝,1,"<7, 0>",[],False,False
+AbyssJewels,深渊珠宝,1,"<7, 0>",[],False,False
+MapFragments,地图碎片,0,"<7, 0>",[],False,False
+MiscMapItems,杂项地图,0,"<7, 0>",[],False,False
+Currency,通货,0,"<7, 0>",[],False,False
+DivinationCards,命运卡,1,"<7, 0>",[],False,False
+UniqueFragments,片段,1,"<7, 0>",[],False,False
+Essence,精华,0,"<7, 0>",[3],False,False
+Delve,探索物品,1,"<7, 0>",[],False,False
+Scarab,圣甲虫,1,"<7, 0>",[],False,False
+Incubators,孕育石,1,"<7, 0>",[],False,False
+Oils,圣油,1,"<7, 0>",[],False,False
+MetamorphOrgans,脏器,1,"<7, 0>",[],False,False
+HeistItems,夺宝奇兵物品,1,"<7, 0>",[],False,False
+ExpeditionItems,先祖秘藏物品,0,"<7, 0>",[],False,False
+ScourgeCurrency,异度天灾通货物品,0,"<7, 0>",[],False,False
+Sentinel,近卫 ,1,"<7, 0>",[],False,False
+MemoryLine,回忆,1,"<7, 0>",[],False,False
+Microtransactions,商城,4,"<7, 0>",[],True,False
+Relics,遗迹,1,"<7, 0>",[5],False,False

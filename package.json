@@ -1,0 +1,19 @@
+{
+  "name": "apt-tran",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "buildStats": "python translateStats.py",
+    "buildItems": "python translateItems.py",
+    "makeCacheFiles": "python ./createCacheFile.py",
+    "makeDescriptionCacheFile": "python ./description.py",
+    "makeTradeItemsCacheFile": "python ./tradeItems.py",
+    "makeTradeStatsCacheFile": "python ./tradeStats.py"
+  },
+  "dependencies": {
+    "python": "3.10.7"
+  },
+  "devDependencies": {
+    "python": "3.10.7"
+  }
+}

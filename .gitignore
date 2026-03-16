@@ -1,0 +1,19 @@
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# Local History for Visual Studio Code
+.history/
+
+locales
+!Res/locales
+__pycache__
+
+translateDict.json
+translateDictTest.json
+
+*Cache.json
+test.py
